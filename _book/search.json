@@ -1,0 +1,42 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Alberta Forestry and Energy STSM Model Manual",
+    "section": "",
+    "text": "Preface\nThis is a Quarto book.\nTo learn more about Quarto books visit https://quarto.org/docs/books.\n\n1 + 1\n\n[1] 2",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "intro.html",
+    "href": "intro.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "A state-and-transition simulation models (STSM, Daniel et al. 2016) is a spatially explicit landscape simulation models that models landscape change through time. An STSM divides the landscape into discrete units (cells in a raster map), and defines each unit according to its state class and age. During each time step, a call can either remain in its current state or transition to an alternative state. These transitions can be caused by different processes, such as ecological succession, fire, or harvest. In a forested landscape, for example, a deciduous forest stand past some threshold age might be able to transition to a mixedwood stand through succession. Alternatively, it could remain a deciduous stand and age by one time step. Another possibility is that it is disturbed (e.g., by fire or harvest) and regenerates as a deciduous stand but the age is re-set to zero. Each disturbance and transition has a specific probability of occurring during a time step, and the transitions that are possible for a given cell are conditional on the current state (and often the age) of the cell.\nFigure 1 of this manual, a re-print of Figure 1 from Daniel et al. (2016) shows a diagram of a simplified STSM. In this case, a deciduous cell can transition to being a mixedwood cell through succession, and a mixedwod cell can transition to a conifer cell (but a deciduous cell cannot transition to a conifer cell). Any cell can also either burn or be harvested, in which case it would transition to deciduous stand of age 0.\n\n\n\n“Figure 1. A reprint of Figure 1 from Daniel et al. (2016) showing a diagram of how a state-and-transition simulation model works.\n\n\nThis manual describes the process of creating and running stochastic state-and-transition simulation models using the SyncroSim platform developed by ApexRMS. Full documentation for SyncroSim is available at https://docs.syncrosim.com/home/index.html.\n\n\n\n\nDaniel, Colin J., Leonardo Frid, Benjamin M. Sleeter, and Marie‐Josée Fortin. 2016. “State‐and‐transition Simulation Models: A Framework for Forecasting Landscape Change.” Methods in Ecology and Evolution 7 (11): 1413–23. https://doi.org/10.1111/2041-210X.12597.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "summary.html",
+    "href": "summary.html",
+    "title": "2  Summary",
+    "section": "",
+    "text": "In summary, this book has no content whatsoever.\n\n1 + 1\n\n[1] 2",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Summary</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Daniel, Colin J., Leonardo Frid, Benjamin M. Sleeter, and Marie‐Josée\nFortin. 2016. “State‐and‐transition Simulation Models: A Framework\nfor Forecasting Landscape Change.” Methods in Ecology and\nEvolution 7 (11): 1413–23. https://doi.org/10.1111/2041-210X.12597.",
+    "crumbs": [
+      "References"
+    ]
+  }
+]

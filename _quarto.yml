@@ -1,0 +1,24 @@
+project:
+  type: book
+
+book:
+  title: "Alberta Forestry and Energy STSM Model Manual"
+  author: "Andrew Crosby, PhD"
+  date: "2026-11-30"
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - references.qmd
+
+bibliography: zotero-bt-json.json
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+
+editor: visual
+
