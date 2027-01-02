@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Alberta Forestry and Energy STSM Model Manual",
     "section": "",
-    "text": "Preface\nThis is a Quarto book.\nTo learn more about Quarto books visit https://quarto.org/docs/books.\n\n1 + 1\n\n[1] 2",
+    "text": "Preface\nIn 2023–2026, the Alberta Biodiversity Conservation (ABC) Program developed State-and-Transition Simulation Models to estimate future landscape change in the Oil Sands Region (OSR) of Alberta. The objective of these models was to estimate risks to wildlife population under different land-use and climate scenarios. The purpose of this manual is to describe the development of those models so that interested users can understand the process and build on it to ask new questions about the impacts of land-use and climate change on wildlife in Alberta.\nSimulations can be used as a very effective tool to:\n\nEvaluate the implications of alternative management scenarios for landscape patterns and wildlife populations\nEvaluate potential outcomes under alternative assumptions about ecological processes and human activities\nCharacterize uncertainty in potential outcome based on:\n\n\nStochasticity in processes being modeled\nUncertainty about model parameters (e.g. predictive model coefficients, probability distributions)\nUncertainty about ecological processes (e.g. population processes or climate change)\nUncertainty about future human activity\n\n\nUnderstand the future probabilistically, meaning that rather than trying to predict a (very uncertain) future population, estimating probabilitiies of specific outcomes.",
     "crumbs": [
       "Preface"
     ]
