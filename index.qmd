@@ -10,12 +10,13 @@ Simulations can be used as a very effective tool to:
 
 3.  Characterize uncertainty in potential outcome based on:
 
-- Stochasticity in processes being modeled
+  * Stochasticity in processes being modeled
 
-- Uncertainty about model parameters (e.g. predictive model coefficients, probability distributions)
+  * Uncertainty about model parameters (e.g. predictive model coefficients, probability distributions)
 
-- Uncertainty about ecological processes (e.g. population processes or climate change)
+  * Uncertainty about ecological processes (e.g. population processes or climate change)
 
-- Uncertainty about future human activity
+  * Uncertainty about future human activity
 
-4.  Understand the future probabilistically
+4.  Understand the future probabilistically, meaning that rather than trying to predict a (very uncertain) future population, estimating probabilities of specific outcomes. 
+
